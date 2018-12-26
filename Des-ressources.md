@@ -14,7 +14,7 @@ Pour y accéder, cherchez dans votre moteur de recherche des vidéos avec comme 
 
 ### Le site ICN de l'académie de Grenoble : [http://www.ac-grenoble.fr/disciplines/informatiquelycee/ICN_opt.html](http://www.ac-grenoble.fr/disciplines/informatiquelycee/ICN_opt.html)
 
-On y trouve plusieurs ressources dont : 
+On y trouve plusieurs ressources (en français) dont : 
 - les bases de P5.JS
 - Les images avec P5.JS
 - Les vidéos avec P5.JS
@@ -22,3 +22,10 @@ On y trouve plusieurs ressources dont :
 
 Les activités proposées vous feront découvrir les possibilités de P5.JS.
 
+### Le site du lycée Corbusier : [http://www.lyceelecorbusier.eu/p5js/](http://www.lyceelecorbusier.eu/p5js/)
+
+Une présentation en français très complète de P5.JS.
+
+### Les librairies complémentaires : [https://p5js.org/libraries/](https://p5js.org/libraries/)
+
+Lorsqu'on veut travailler dans un domaine spécifique, on peut soit utiliser une des nombreuses librairies existantes, soit construire sa propre librairie.
