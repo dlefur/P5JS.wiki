@@ -7,13 +7,13 @@ Ce site est la référence ! Vous y trouverez principalement :
 - les fonctions de références ;
 - des exemples concrets.
 
-### Les vidéos de David Shiffman : [https://shiffman.net/videos/](https://shiffman.net/videos/)
+### Les vidéos de Daniel Shiffman : [https://shiffman.net/videos/](https://shiffman.net/videos/)
 
 Des vidéos un peu folles, pas vraiment ficelées, mais étonnamment agréables à suivre et instructives. 
 Pour y accéder, cherchez dans votre moteur de recherche des vidéos avec comme mots-clés `P5.JS`  et ce qui vous intéresse (en anglais !!!).
 
 
-### Programming from A to Z de David Shiffman : [https://shiffman.net/a2z/](https://shiffman.net/a2z/)
+### Programming from A to Z de Daniel Shiffman : [https://shiffman.net/a2z/](https://shiffman.net/a2z/)
 
 On y retrouve les vidéos du même auteur ainsi qu'une bonne organisation, des notes sur des tas de choses qui vont bien au delà de P5JS.
 
