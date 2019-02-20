@@ -2,7 +2,7 @@
 
 Vidéo : [https://youtu.be/c3TeLi6Ns1E](https://youtu.be/c3TeLi6Ns1E)
 
-L'exemple du code ci-dessous que vous pouvez essayer : [https://editor.p5js.org/dlefur@gmail.com/present/KYq6wOAgu](https://editor.p5js.org/dlefur@gmail.com/present/KYq6wOAgu)
+L'exemple du code ci-dessous que vous pouvez essayer : [https://editor.p5js.org/dlefur@gmail.com/present/KYq6wOAgu](https://editor.p5js.org/dlefur@gmail.com/sketches/KYq6wOAgu)
 
 ``` javascript
 // initialisation
