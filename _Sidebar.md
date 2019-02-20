@@ -1,6 +1,6 @@
 ### Les étapes
 - [Dessiner des formes](https://github.com/dlefur/P5JS/wiki/Dessiner-des-formes)
-- Les transformations des formes
+- [Les transformations des formes](https://github.com/dlefur/P5JS/wiki/Les-transformations-des-formes)
 ### Ressources
 - [Home](https://github.com/dlefur/P5JS/wiki)
 - [Pourquoi P5.JS ?](https://github.com/dlefur/P5JS/wiki/P5.JS-:-programmer-pour-cr%C3%A9er.)
