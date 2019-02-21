@@ -13,40 +13,40 @@ let k=1;   // pour l'échelle de l'ellipse
 
 function setup() {
   createCanvas(400, 400);
-	stroke(2);
-	fill(0,50,200);
-	rectMode(CENTER);
-	angleMode(DEGREES);
+  stroke(2);
+  fill(0,50,200);
+  rectMode(CENTER);
+  angleMode(DEGREES);
 }
 
 function draw() {
   background(220);
 	
-	//animation du rectangle
-	push();
-	translate(x,100);
-	rotate(0);
-	scale(2);
-	fill(255,0,0);
-	rect(0,0,20,10);
-	pop();
-	x=x+1;
+  //animation du rectangle
+  push();
+  translate(x,100);
+  rotate(0);
+  scale(2);
+  fill(255,0,0);
+  rect(0,0,20,10);
+  pop();
+  x=x+1;
 	
-	//animation de l'ellipse
-	push();
-	translate(200,200);
-	rotate(ang);
-	scale(k);
-	ellipse(0,0,100,50);
-	pop();
-	ang=ang+1;
-	k=k*0.996;
+  //animation de l'ellipse
+  push();
+  translate(200,200);
+  rotate(ang);
+  scale(k);
+  ellipse(0,0,100,50);
+  pop();
+  ang=ang+1;
+  k=k*0.996;
 }
 
 //fonction lancée au clic de la souris
 function mousePressed() {
-	x=0;
-	ang=0;
-	k=1;
+  x=0;
+  ang=0;
+  k=1;
 }
 ```
