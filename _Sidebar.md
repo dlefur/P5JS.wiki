@@ -1,7 +1,7 @@
 ### Les étapes
 - [Dessiner des formes](https://github.com/dlefur/P5JS/wiki/Dessiner-des-formes)
 - [Les transformations des formes](https://github.com/dlefur/P5JS/wiki/Les-transformations-des-formes)
-- La boucle for
+- [La boucle For](https://github.com/dlefur/P5JS/wiki/La-boucle-For)
 
 ### Ressources
 - [Home](https://github.com/dlefur/P5JS/wiki)
