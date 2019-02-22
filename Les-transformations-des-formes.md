@@ -1,6 +1,22 @@
-Vidéo : [https://youtu.be/o9sgjuh-CBM](https://youtu.be/o9sgjuh-CBM)
+### Vidéos :
+* [https://youtu.be/o9sgjuh-CBM](https://youtu.be/o9sgjuh-CBM)
+* [https://youtu.be/pkHZTWOoTLM](https://youtu.be/pkHZTWOoTLM)
 
-Vidéo : [https://youtu.be/pkHZTWOoTLM](https://youtu.be/pkHZTWOoTLM)
+### Le principe
+
+Le plus simple consiste à définir une forme **autour du point (0,0)**. En effet, la rotation ou le facteur d'échelle se font autour de ce point. On peut donc en dernier lien placer l'objet par une translation. Enfin, on protège les autres éléments en se servant les instruction **push** et **pop**. 
+
+On a donc intérêt à utiliser les instructions dans cet ordre : 
+```javascript
+push();
+translate(x,y); // on l'écrit en premier mais elle s'exécute en dernier !!!!
+rotate(ang);
+scale(k);
+...la forme...
+pop();
+```
+
+### Un exemple
 
 Lien vers le code ci-dessous : [https://editor.p5js.org/dlefur@gmail.com/sketches/hQQvbPmA1](https://editor.p5js.org/dlefur@gmail.com/sketches/hQQvbPmA1)
 
