@@ -16,6 +16,8 @@ scale(k);
 pop();
 ```
 
+À noter que si on place dans le bloc  **push/pop** des instructions sur les paramètres de tracés (fill, stroke, ...), ceux-ci ne s'appliqueront que dans ce bloc.
+
 ### Un exemple
 
 Lien vers le code ci-dessous : [https://editor.p5js.org/dlefur@gmail.com/sketches/hQQvbPmA1](https://editor.p5js.org/dlefur@gmail.com/sketches/hQQvbPmA1)
