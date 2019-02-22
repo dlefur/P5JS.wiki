@@ -1,6 +1,8 @@
-### Dessiner des formes
+### Vidéo
 
-Vidéo : [https://youtu.be/c3TeLi6Ns1E](https://youtu.be/c3TeLi6Ns1E)
+[https://youtu.be/c3TeLi6Ns1E](https://youtu.be/c3TeLi6Ns1E)
+
+### Un exemple
 
 L'exemple du code ci-dessous que vous pouvez essayer : [https://editor.p5js.org/dlefur@gmail.com/present/KYq6wOAgu](https://editor.p5js.org/dlefur@gmail.com/sketches/KYq6wOAgu)
 
