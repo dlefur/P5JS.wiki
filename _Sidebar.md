@@ -6,7 +6,8 @@
 
 ### Quelques notions sur HTML et CSS
 
-- [Lien entre HTML et PJS](https://github.com/dlefur/P5JS/wiki/Lien-entre-HTML-et-P5JS)
+- [Lien entre HTML et P5JS](https://github.com/dlefur/P5JS/wiki/Lien-entre-HTML-et-P5JS)
+- Comment placer le canvas dans la page HTML ?
 
 ### Ressources
 - [Home](https://github.com/dlefur/P5JS/wiki)
