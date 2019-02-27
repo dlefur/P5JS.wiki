@@ -9,6 +9,7 @@
 - [Lien entre HTML et P5JS](https://github.com/dlefur/P5JS/wiki/Lien-entre-HTML-et-P5JS)
 - [Comment placer le canvas dans la page HTML ?](https://github.com/dlefur/P5JS/wiki/Comment-placer-le-canvas-dans-la-page-HTML-%3F)
 - [Premières notions en CSS](https://github.com/dlefur/P5JS/wiki/Premi%C3%A8res-notions-de-CSS)
+- [Un modèle complet](https://github.com/dlefur/P5JS/wiki/Un-mod%C3%A8le-complet)
 
 ### Ressources
 - [Home](https://github.com/dlefur/P5JS/wiki)
