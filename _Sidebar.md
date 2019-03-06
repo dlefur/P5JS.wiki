@@ -12,7 +12,7 @@
 - [Un modèle complet](https://github.com/dlefur/P5JS/wiki/Un-mod%C3%A8le-complet)
 
 ### Multimédia
-- Jouer un fichier de son
+- [Jouer un fichier de son](https://github.com/dlefur/P5JS/wiki/Jouer-un-fichier-de-sons)
 - Visualiser une vidéo
 
 ### Ressources
