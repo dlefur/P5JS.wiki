@@ -11,6 +11,10 @@
 - [Premières notions en CSS](https://github.com/dlefur/P5JS/wiki/Premi%C3%A8res-notions-de-CSS)
 - [Un modèle complet](https://github.com/dlefur/P5JS/wiki/Un-mod%C3%A8le-complet)
 
+### Multimédia
+- Jouer un fichier de son
+- Visualiser une vidéo
+
 ### Ressources
 - [Home](https://github.com/dlefur/P5JS/wiki)
 - [Pourquoi P5.JS ?](https://github.com/dlefur/P5JS/wiki/P5.JS-:-programmer-pour-cr%C3%A9er.)
