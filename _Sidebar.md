@@ -13,7 +13,7 @@
 
 ### Multimédia
 - [Jouer un fichier de son](https://github.com/dlefur/P5JS/wiki/Jouer-un-fichier-de-sons)
-- Visualiser une vidéo
+- [Visualiser une vidéo](https://github.com/dlefur/P5JS/wiki/Jouer-une-vid%C3%A9o)
 
 ### Ressources
 - [Home](https://github.com/dlefur/P5JS/wiki)
