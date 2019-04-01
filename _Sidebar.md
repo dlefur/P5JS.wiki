@@ -1,4 +1,4 @@
-- [Projets] (https://github.com/dlefur/P5JS/wiki/Projets)
+[Projets](https://github.com/dlefur/P5JS/wiki/Projets)
 
 ### Pour débuter
 - [Dessiner des formes](https://github.com/dlefur/P5JS/wiki/Dessiner-des-formes)
