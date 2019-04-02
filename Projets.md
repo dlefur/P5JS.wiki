@@ -6,7 +6,7 @@ https://youtu.be/IIrC5Qcb2G4
 
 ### Site de musique : Manuela, Stéphanie
 
-Comment par structurer la page et le mécanisme pour passer d'une page à l'autre : bandeau, menu ...
+Commencer par structurer la page et créer le mécanisme pour passer d'une page à l'autre : bandeau, menu ...
 
 ### Site sur le skateboard
 
