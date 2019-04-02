@@ -14,4 +14,6 @@ http://interativos.globoesporte.globo.com/futebol/copa-do-mundo/especial/o-tom-d
 
 ### Psicodélico : Beatriz, Vitor
 
-### Cobrinha : Bétrice, Yohana
+### Cobrinha : Béatrice, Yohana
+
+https://youtu.be/AaGK-fj-BAM
