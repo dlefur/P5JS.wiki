@@ -17,6 +17,9 @@
 - [Jouer un fichier de son](https://github.com/dlefur/P5JS/wiki/Jouer-un-fichier-de-sons)
 - [Visualiser une vidéo](https://github.com/dlefur/P5JS/wiki/Jouer-une-vid%C3%A9o)
 
+### Les classes
+- [Un exemple de classes]()
+
 ### Ressources
 - [Home](https://github.com/dlefur/P5JS/wiki)
 - [Pourquoi P5.JS ?](https://github.com/dlefur/P5JS/wiki/P5.JS-:-programmer-pour-cr%C3%A9er.)
