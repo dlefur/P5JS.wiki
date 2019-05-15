@@ -18,7 +18,7 @@
 - [Visualiser une vidéo](https://github.com/dlefur/P5JS/wiki/Jouer-une-vid%C3%A9o)
 
 ### Les classes
-- [Un exemple de classes]()
+- [Un exemple de classes](https://github.com/dlefur/P5JS/wiki/Un-exemple-de-classes)
 
 ### Ressources
 - [Home](https://github.com/dlefur/P5JS/wiki)
